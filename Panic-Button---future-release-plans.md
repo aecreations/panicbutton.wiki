@@ -5,7 +5,7 @@ A tentative list of features and improvements being planned for upcoming release
 - Integration with Firefox Australis UI
 - Visual refresh of toolbar button icons
 - Redesign of extension preferences dialog
-- Customizable shortcut key ([issue #4](https://github.com/aecreations/panicbutton/issues/4))
+- [DEFERRED] ~~Customizable shortcut key ([issue #4](https://github.com/aecreations/panicbutton/issues/4))~~
 - Mac OS X: Improvements to Restore Session windoid
 - [DONE] ~~Make it work with Private Browsing mode ([issue #1](https://github.com/aecreations/panicbutton/issues/1))~~
 
