@@ -6,7 +6,7 @@ A tentative list of features and improvements being planned for upcoming release
 - [IN PROGRESS] Integration with Firefox Australis UI
 - [IN PROGRESS] Visual refresh of toolbar button icons
 - [DONE] ~~Redesign of extension preferences dialog~~
-- [DEFERRED] ~~Customizable shortcut key ([issue #4](https://github.com/aecreations/panicbutton/issues/4))~~
+- Customizable shortcut key ([issue #4](https://github.com/aecreations/panicbutton/issues/4))
 - [DONE] ~~Make it work with Private Browsing mode ([issue #1](https://github.com/aecreations/panicbutton/issues/1))~~
 
 Low Priority Features/Improvements:
