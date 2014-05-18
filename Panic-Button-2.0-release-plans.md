@@ -1,7 +1,7 @@
 ### 2.0b2 - Feature freeze, string freeze
 - [DONE] ~~Finish customizable shortcut key~~
 - [DONE] ~~Adjust the extension prefs dialog height on Mac OS X~~
-- Test with Firefox upgrade to version 29 (Australis UI)
+- [DONE] ~~Test with Firefox upgrade to version 29 (Australis UI)~~
 - [DONE] ~~Compatibility testing with [Keyconfig](http://mozilla.dorando.at/) and [Customizable Shortcuts](https://addons.mozilla.org/firefox/addon/customizable-shortcuts/) extensions~~
 - [DONE] ~~Compatibility testing with [Classic Theme Restorer](https://addons.mozilla.org/en-US/firefox/addon/classicthemerestorer/)~~
 
