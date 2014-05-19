@@ -1,4 +1,5 @@
 ### 2.0b2 - Feature freeze, string freeze
+- Panic Button icon quick customize
 - [DONE] ~~Finish customizable shortcut key~~
 - [DONE] ~~Adjust the extension prefs dialog height on Mac OS X~~
 - [DONE] ~~Test with Firefox upgrade to version 29 (Australis UI)~~
