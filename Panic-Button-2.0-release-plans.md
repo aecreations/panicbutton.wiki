@@ -9,8 +9,8 @@
 ### 2.0rc1 - Release candidate: code freeze
 - Localized UI strings from Babelzilla
 - [DONE] ~~Tweaks to extension prefs dialog: In Customize tab, make icon radio group a proper groupbox (on Mac OS X)~~
-- Other cosmetic fixes, especially for issues #5 and #7 
-- Other bug fixes
+- [DONE] ~~Other cosmetic fixes, especially for issues #5 and #7 ~~
+- [DONE] ~~Other bug fixes~~
 
 ### 2.0 - Release to web
 - Bug fixes for showstopper issues ONLY
