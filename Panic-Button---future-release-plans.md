@@ -7,7 +7,7 @@ A tentative list of features and improvements being planned for upcoming release
 - Bug fix: Debug logging in the browser console is turned on in Panic Button 2.0 ([issue #10](Debug logging in the browser console is turned on in Panic Button 2.0 ))
 
 
-**Future (not scheduled):**
+**Future (post-2.0.1):**
 - Enhancement to "Hide and Replace" action: replace with browser tabs ([issue #2](https://github.com/aecreations/panicbutton/issues/2))
 
 
