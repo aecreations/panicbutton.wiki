@@ -7,7 +7,7 @@ A tentative list of features and improvements being planned for upcoming release
 
 **Version 2.0.3 - if necessary**
 
-- Eliminate usage of deprecated FUEL API
+- Eliminate usage of deprecated FUEL API.  Make 2.0.3 public if the FUEL API is eliminated from Firefox before version 2.1 is ready
 - Confirm functionality with Firefox e10s
 
 
