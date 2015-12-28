@@ -3,6 +3,7 @@ A tentative list of features and improvements being planned for upcoming release
 **Version 2.1:**
 
 - Reverse contrast toolbar button icons when a dark-coloured theme is in use
+- Improvements to extension preferences dialog, Customize panel
 
 
 **Version 2.0.3 (if necessary):**
