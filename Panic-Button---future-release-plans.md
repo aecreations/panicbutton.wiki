@@ -2,7 +2,10 @@ A tentative list of features and improvements being planned for upcoming release
 
 **Version 2.1:**
 
-- Reverse contrast toolbar button icons when a dark-coloured theme is in use
+- Reverse contrast toolbar button icons when a dark-coloured theme is in use ([issue #15](https://github.com/aecreations/panicbutton/issues/15))
+- Tooltip for the Panic Button toolbar button ([issue #17](https://github.com/aecreations/panicbutton/issues/17))
+- Hide a specific window ([issue #16](https://github.com/aecreations/panicbutton/issues/16))
+- Set password for restoring session ([issue #18](https://github.com/aecreations/panicbutton/issues/18))
 - Improvements to extension preferences dialog, Customize panel
 
 
