@@ -9,9 +9,9 @@ A tentative list of features and improvements being planned for upcoming release
 - Improvements to extension preferences dialog, Customize panel
 
 
-**Version 2.0.3 (if necessary):**
+**Version 2.0.3** (to be released prior to Firefox 47)
 
-- Eliminate usage of deprecated FUEL API.  Make 2.0.3 public if the FUEL API is eliminated from Firefox before version 2.1 is ready
+- Eliminate usage of deprecated FUEL API
 - Confirm functionality with Firefox e10s
 
 
