@@ -1,4 +1,9 @@
 A tentative list of features and improvements being planned for upcoming releases of Panic Button.
+**Version 2.0.3** (to be released prior to Firefox 47)
+
+- Eliminate usage of deprecated FUEL API
+- Confirm functionality with Firefox e10s
+
 
 **Version 2.1:**
 
@@ -7,12 +12,6 @@ A tentative list of features and improvements being planned for upcoming release
 - Hide a specific window ([issue #16](https://github.com/aecreations/panicbutton/issues/16))
 - Set password for restoring session ([issue #18](https://github.com/aecreations/panicbutton/issues/18))
 - Improvements to extension preferences dialog, Customize panel
-
-
-**Version 2.0.3** (to be released prior to Firefox 47)
-
-- Eliminate usage of deprecated FUEL API
-- Confirm functionality with Firefox e10s
 
 
 **Future:**
