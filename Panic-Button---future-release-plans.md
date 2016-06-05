@@ -11,12 +11,12 @@ A tentative list of features and improvements being planned for upcoming release
 
 - Reverse contrast toolbar button icons when a dark-coloured theme is in use ([issue #15](https://github.com/aecreations/panicbutton/issues/15))
 - Tooltip for the Panic Button toolbar button ([issue #17](https://github.com/aecreations/panicbutton/issues/17))
-- Hide a specific window ([issue #16](https://github.com/aecreations/panicbutton/issues/16))
 - Set password for restoring session ([issue #18](https://github.com/aecreations/panicbutton/issues/18))
 - Improvements to extension preferences dialog, Customize panel
 
 
 **Future:**
+- Hide a specific window ([issue #16](https://github.com/aecreations/panicbutton/issues/16))
 - Enhancement to "Hide and Replace" action: replace with browser tabs ([issue #2](https://github.com/aecreations/panicbutton/issues/2))
 
 
