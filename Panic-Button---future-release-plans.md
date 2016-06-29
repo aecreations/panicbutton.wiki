@@ -1,7 +1,7 @@
 A tentative list of features and improvements being planned for upcoming releases of Panic Button.
 
 
-**Version 2.0.3/2.0.4** (to be released prior to Firefox 47)
+[DONE] ~~**Version 2.0.3/2.0.4** (to be released prior to Firefox 47)~~
 
 - Eliminate usage of deprecated FUEL API
 - Confirm functionality with Firefox e10s
