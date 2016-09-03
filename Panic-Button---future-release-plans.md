@@ -9,7 +9,7 @@ A tentative list of features and improvements being planned for upcoming release
 
 **Version 3.0:**
 
-- Reverse contrast toolbar button icons when a dark-coloured theme is in use ([issue #15](https://github.com/aecreations/panicbutton/issues/15))
+- [DONE] ~~Reverse contrast toolbar button icons when a dark-coloured theme is in use ([issue #15](https://github.com/aecreations/panicbutton/issues/15))~~
 - Darker toolbar and menu button icons when on Mac OS X 10.10 (Yosemite) or newer
 - [DONE] ~~Tooltip for the Panic Button toolbar button ([issue #17](https://github.com/aecreations/panicbutton/issues/17))~~
 - [DONE] ~~Set password for restoring session ([issue #18](https://github.com/aecreations/panicbutton/issues/18))~~
