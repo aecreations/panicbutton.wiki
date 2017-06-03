@@ -10,6 +10,7 @@
 
 **4.0 beta 2** - feature freeze and localization freeze:
 - Password protection for Hide and Replace action
+- Ability to select reverse contrast versions of the toolbar button icons
 - All UI strings localizable
 - Further styling adjustments as needed
 
