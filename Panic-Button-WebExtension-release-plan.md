@@ -5,6 +5,7 @@
 **4.0 beta 1:**
 - Extension preferences - toolbar button icon picker
 - Extension preferences - explanation of each Panic Button action option
+- Ability to revert to default extension prefs
 - Styling of extension preferences UI
 
 **4.0 beta 2** - feature freeze and localization freeze:
