@@ -7,7 +7,7 @@ A tentative list of features and improvements being planned for upcoming release
 - Confirm functionality with Firefox e10s
 
 
-**Version 3.0:**
+[DONE] ~~**Version 3.0:**~~
 
 - [DONE] ~~Reverse contrast toolbar button icons when a dark-coloured theme is in use ([issue #15](https://github.com/aecreations/panicbutton/issues/15))~~
 - [DONE] ~~Darker toolbar and menu button icons when on Mac OS X 10.10 (Yosemite) or newer~~
