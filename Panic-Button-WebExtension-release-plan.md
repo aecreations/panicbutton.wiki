@@ -1,18 +1,18 @@
-4.0 alpha 2:
+**4.0 alpha 2:**
 - Toolbar button icon customization - select from 20 built-in icons
 - Toolbar button caption
 
-4.0 beta 1:
+**4.0 beta 1:**
 - Extension preferences - toolbar button icon picker
 - Extension preferences - explanation of each Panic Button action option
 - Styling of extension preferences UI
 
-4.0 beta 2 - feature freeze and localization freeze:
+**4.0 beta 2** - feature freeze and localization freeze:
 - Password protection for Hide and Replace action
 - All UI strings localizable
 - Further styling adjustments as needed
 
-4.0 release candidate - code freeze:
+**4.0 release candidate** - code freeze:
 - Localize Panic Button in languages other than English
 - Fixes for any showstopper bugs
 
