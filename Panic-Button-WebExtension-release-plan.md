@@ -17,7 +17,7 @@
 **3.0.3**:
 - Final release of XUL-based Panic Button
 - Convert to bootstrapped (restartless) extension
-- Embedded WebExtension to transfer user prefs to local storage
+- Embedded WebExtension to migrate user prefs to local storage
 
 **4.0 release candidate** - code freeze:
 - Localize Panic Button in languages other than English
