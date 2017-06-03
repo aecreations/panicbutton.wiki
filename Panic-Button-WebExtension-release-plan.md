@@ -14,6 +14,11 @@
 - All UI strings localizable
 - Further styling adjustments as needed
 
+**3.0.3**:
+- Final release of XUL-based Panic Button
+- Convert to bootstrapped (restartless) extension
+- Embedded WebExtension to transfer user prefs to local storage
+
 **4.0 release candidate** - code freeze:
 - Localize Panic Button in languages other than English
 - Complete testing of Panic Button on other OS platforms, and fix any platform-specific bugs
