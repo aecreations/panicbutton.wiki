@@ -15,4 +15,8 @@
 **4.0 release candidate** - code freeze:
 - Localize Panic Button in languages other than English
 - Fixes for any showstopper bugs
+- Cosmetic bug fixes
+
+**4.0** - release to web:
+- Bug fixes for showstopper issues ONLY
 
