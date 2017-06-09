@@ -1,6 +1,6 @@
-**4.0 alpha 2:**
-- Toolbar button icon customization - select from 20 built-in icons
-- Toolbar button caption
+**4.0 alpha 2:** - DONE
+- [DONE] ~~Toolbar button icon customization - select from 20 built-in icons~~
+- [DONE] ~~Toolbar button caption~~
 
 **4.0 beta 1** - first Development Channel release on Mozilla Add-ons:
 - Extension preferences - toolbar button icon picker
