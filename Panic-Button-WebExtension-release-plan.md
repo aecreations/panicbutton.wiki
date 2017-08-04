@@ -3,7 +3,7 @@
 - [DONE] ~~Toolbar button caption~~
 
 **4.0 beta 1** - first Development Channel release on Mozilla Add-ons:
-- Extension preferences - toolbar button icon picker
+- [DONE] ~~Extension preferences - toolbar button icon picker~~
 - Extension preferences - explanation of each Panic Button action option
 - Ability to revert to default extension prefs
 - Styling of extension preferences UI
