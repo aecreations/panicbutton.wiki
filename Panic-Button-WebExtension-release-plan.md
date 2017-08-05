@@ -7,17 +7,13 @@
 - [DONE] ~~Extension preferences - explanation of each Panic Button action option~~
 - [DONE] ~~Ability to revert to default extension prefs~~
 - [DONE] ~~Styling of extension preferences UI~~
+- Show confirmation message when extension pref changes are saved
 
 **4.0 beta 2** - feature freeze and localization freeze:
 - Password protection for Hide and Replace action
 - Ability to select reverse contrast versions of the toolbar button icons
 - All UI strings localizable
 - Further styling adjustments as needed
-
-**3.0.3**:
-- Final release of XUL-based Panic Button
-- Convert to bootstrapped (restartless) extension
-- Embedded WebExtension to migrate user prefs to local storage
 
 **4.0 release candidate** - code freeze:
 - Localize Panic Button in languages other than English
