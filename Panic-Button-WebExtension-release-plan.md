@@ -13,6 +13,7 @@
 - Password protection for Hide and Replace action
 - Ability to select reverse contrast versions of the toolbar button icons
 - All UI strings localizable
+- Use pixels instead of points for sizing text, in extension preferences
 - Further styling adjustments as needed
 
 **4.0 release candidate** - code freeze:
