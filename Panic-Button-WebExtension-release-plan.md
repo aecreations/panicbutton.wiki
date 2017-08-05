@@ -12,6 +12,8 @@
 **4.0 beta 2** - feature freeze and localization freeze:
 - Password protection for Hide and Replace action
 - Ability to select reverse contrast versions of the toolbar button icons
+- Custom toolbar button icon
+- Store user prefs in `storage.sync`
 - All UI strings localizable
 - In extension preferences, use pixels (px) instead of points (pts) for sizing text
 - Further styling adjustments as needed
