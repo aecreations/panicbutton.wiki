@@ -5,7 +5,7 @@
 **4.0 beta 1** - first Development Channel release on Mozilla Add-ons:
 - [DONE] ~~Extension preferences - toolbar button icon picker~~
 - [DONE] ~~Extension preferences - explanation of each Panic Button action option~~
-- Ability to revert to default extension prefs
+- [DONE] ~~Ability to revert to default extension prefs~~
 - [DONE] ~~Styling of extension preferences UI~~
 
 **4.0 beta 2** - feature freeze and localization freeze:
