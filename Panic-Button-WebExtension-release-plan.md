@@ -2,7 +2,7 @@
 - [DONE] ~~Toolbar button icon customization - select from 20 built-in icons~~
 - [DONE] ~~Toolbar button caption~~
 
-**4.0 beta 1** - first Development Channel release on Mozilla Add-ons:
+**4.0 beta 1** - first Development Channel release on Mozilla Add-ons - RELEASED:
 - [DONE] ~~Extension preferences - toolbar button icon picker~~
 - [DONE] ~~Extension preferences - explanation of each Panic Button action option~~
 - [DONE] ~~Ability to revert to default extension prefs~~
