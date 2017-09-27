@@ -7,3 +7,7 @@ Learn more and install the Firefox extension from the [AE Creations website](htt
 ## News
 
 Panic Button is being rewritten as a [WebExtension](https://developer.mozilla.org/en-US/Add-ons/WebExtensions) so that it can remain compatible with Firefox, which will remove support for legacy XUL+XPCOM extensions beginning in Firefox 57, [scheduled for release in November 2017](https://wiki.mozilla.org/RapidRelease/Calendar).
+
+### Panic Button/wx 4.0 beta 1 - now available
+
+More information and instructions on how to download and install it are posted to the [AE Creations Blog](http://aecreations.blogspot.ca/2017/08/panic-buttonwx-40-beta-1-released.html).
