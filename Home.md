@@ -10,4 +10,4 @@ Panic Button is being rewritten as a [WebExtension](https://developer.mozilla.or
 
 ### Panic Button/wx 4.0 beta 1 - now available
 
-More information and instructions on how to download and install it are posted to the [AE Creations Blog](http://aecreations.blogspot.ca/2017/08/panic-buttonwx-40-beta-1-released.html).
+More information and instructions on how to download and install it can be found in the [AE Creations blog](http://aecreations.blogspot.ca/).
