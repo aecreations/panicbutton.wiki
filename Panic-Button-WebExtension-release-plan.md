@@ -12,7 +12,6 @@
 **4.0 beta 2** - feature freeze and localization freeze:
 - Ability to select reverse contrast versions of the toolbar button icons
 - [DONE] ~~Custom toolbar button icon~~
-- All UI strings localizable
 - Revamped extension preferences UI
 - Further styling adjustments as needed
 - [WON'T DO] ~~Store user prefs in `storage.sync`~~
@@ -28,4 +27,5 @@
 - Bug fixes for showstopper issues ONLY
 
 ## Features deferred or won't be implemented
+- All UI strings localizable
 - Password protection for Hide and Replace action - deferred until Mozilla fixes issue where new browser window sizes shrink to match size of last-opened dialog
