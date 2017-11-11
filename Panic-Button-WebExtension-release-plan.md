@@ -10,13 +10,12 @@
 - [DONE] ~~Show confirmation message when extension pref changes are saved~~
 
 **4.0 beta 2** - feature freeze and localization freeze:
-- Password protection for Hide and Replace action
 - Ability to select reverse contrast versions of the toolbar button icons
-- Custom toolbar button icon
-- Store user prefs in `storage.sync`
+- [DONE] ~~Custom toolbar button icon~~
 - All UI strings localizable
-- In extension preferences, use pixels (px) instead of points (pts) for sizing text
+- Revamped extension preferences UI
 - Further styling adjustments as needed
+- [WON'T DO] ~~Store user prefs in `storage.sync`~~
 
 **4.0 release candidate** - code freeze:
 - Localize Panic Button in languages other than English
@@ -28,3 +27,5 @@
 **4.0** - release to web:
 - Bug fixes for showstopper issues ONLY
 
+## Features deferred or won't be implemented
+- Password protection for Hide and Replace action - deferred until Mozilla fixes issue where new browser window sizes shrink to match size of last-opened dialog
