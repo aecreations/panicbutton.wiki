@@ -27,5 +27,5 @@
 - Bug fixes for showstopper issues ONLY
 
 ## Features deferred or won't be implemented
-- All UI strings localizable
+- All UI strings localizable (postpone to 4.0.1)
 - Password protection for Hide and Replace action - deferred until Mozilla fixes issue where new browser window sizes shrink to match size of last-opened dialog
