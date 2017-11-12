@@ -9,11 +9,11 @@
 - [DONE] ~~Styling of extension preferences UI~~
 - [DONE] ~~Show confirmation message when extension pref changes are saved~~
 
-**4.0 beta 2** - feature freeze and localization freeze:
-- Ability to select reverse contrast versions of the toolbar button icons
+**4.0 beta 2** - feature freeze and localization freeze - RELEASED:
+- [DONE] ~~Ability to select reverse contrast versions of the toolbar button icons~~
 - [DONE] ~~Custom toolbar button icon~~
-- Revamped extension preferences UI
-- Further styling adjustments as needed
+- [DONE] ~~Revamped extension preferences UI~~
+- [DONE] ~~Further styling adjustments as needed~~
 - [WON'T DO] ~~Store user prefs in `storage.sync`~~
 
 **4.0 release candidate** - code freeze:
