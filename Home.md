@@ -6,6 +6,6 @@ Learn more and install the Firefox extension from the [AE Creations website](htt
 
 ## News
 
-### Panic Button 4.0.1 - Now Available
+### Panic Button 4.0.2 - Now Available
 
 More information and instructions on how to download and install it can be found in the [AE Creations blog](http://aecreations.blogspot.ca/search/label/panicbutton+release).
