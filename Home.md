@@ -4,7 +4,7 @@ Don't want the boss to catch you surfing the web on company time? Don't want you
 
 Learn more and install the Firefox extension from the [AE Creations website](http://aecreations.sourceforge.net/panicbutton/) or at the [Mozilla Add-ons page](https://addons.mozilla.org/en-US/firefox/addon/panic-button/).
 
-Translations of Panic Button are welcome! Go to the [Panic Button project on Crowdin](https://crowdin.com/project/aecreations-panic-button) to contribute a translation.
+Do you want Panic Button in your language? Go to the [Panic Button project on Crowdin](https://crowdin.com/project/aecreations-panic-button) to contribute a translation.
 
 ## News
 
