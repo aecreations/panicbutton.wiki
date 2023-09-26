@@ -8,6 +8,6 @@ Do you want Panic Button in your language? Go to the [Panic Button project on Cr
 
 ## News
 
-### Panic Button 4.4.4 - Now Available
+### Panic Button 4.4.5 - Now Available
 
 More information and instructions on how to download and install it can be found in the [AE Creations blog](https://aecreations.blogspot.com/search/label/panicbutton+release).
